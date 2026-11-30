@@ -1,0 +1,15 @@
+{{ define "main" }}
+<header class="page-head">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+</header>
+{{ .Content }}
+{{- if eq .Section "projects" }}
+<div class="cards">
+  {{- range .Pages.ByWeight }}{{ partial "project-card.html" . }}{{ end }}
+</div>
+{{- else }}
+  {{- $posts := .Pages.ByDate.Reverse }}
+  {{- if $posts }}{{ partial "post-list.html" $posts }}{{ else }}<p class="muted">{{ T "noPosts" }}</p>{{ end }}
+{{- end }}
+{{ end }}

@@ -1,0 +1,81 @@
+baseURL = "https://pipeknight.github.io/"
+title = "PipeKnight"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+
+[params]
+  githubProfile = "https://github.com/PipeKnight"
+  # Project sites listed here are linked; any other project `site` URL
+  # is shown as "coming soon". Add the DRIG page once it is published:
+  # liveProjectSites = ["https://pipeknight.github.io/drig-race-driver/"]
+  liveProjectSites = []
+
+[languages]
+  [languages.en]
+    locale = "en"
+    label = "English"
+    contentDir = "content/en"
+    weight = 1
+    [languages.en.params]
+      description = "Personal website of PipeKnight."
+    [[languages.en.menus.main]]
+      name = "About"
+      pageRef = "/about"
+      weight = 1
+    [[languages.en.menus.main]]
+      name = "Projects"
+      pageRef = "/projects"
+      weight = 2
+    [[languages.en.menus.main]]
+      name = "Blog"
+      pageRef = "/blog"
+      weight = 3
+    [[languages.en.menus.main]]
+      name = "Contacts"
+      pageRef = "/contacts"
+      weight = 4
+
+  [languages.ru]
+    locale = "ru"
+    label = "Русский"
+    contentDir = "content/ru"
+    weight = 2
+    [languages.ru.params]
+      description = "Личный сайт PipeKnight."
+    [[languages.ru.menus.main]]
+      name = "Обо мне"
+      pageRef = "/about"
+      weight = 1
+    [[languages.ru.menus.main]]
+      name = "Проекты"
+      pageRef = "/projects"
+      weight = 2
+    [[languages.ru.menus.main]]
+      name = "Блог"
+      pageRef = "/blog"
+      weight = 3
+    [[languages.ru.menus.main]]
+      name = "Контакты"
+      pageRef = "/contacts"
+      weight = 4
+
+[markup.goldmark.renderer]
+  unsafe = true  # allows small hand-written HTML blocks in content
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+  page = ["html"]
+
+[privacy]
+  [privacy.youTube]
+    privacyEnhanced = true
+  [privacy.vimeo]
+    enableDNT = true
+  [privacy.x]
+    enableDNT = true
+
+[services.rss]
+  limit = 20

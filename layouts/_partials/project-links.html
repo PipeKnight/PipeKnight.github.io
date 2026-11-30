@@ -1,0 +1,13 @@
+<ul class="links">
+  <li><a href="{{ .RelPermalink }}">{{ T "details" }}</a></li>
+  {{- with .Params.repo }}
+  <li><a href="{{ . }}">{{ T "repository" }}</a></li>
+  {{- end }}
+  {{- with .Params.site }}
+  {{- if in site.Params.liveProjectSites . }}
+  <li><a href="{{ . }}">{{ T "projectSite" }}</a></li>
+  {{- else }}
+  <li><span class="soon">{{ T "projectSite" }} <span class="badge">{{ T "comingSoon" }}</span></span></li>
+  {{- end }}
+  {{- end }}
+</ul>

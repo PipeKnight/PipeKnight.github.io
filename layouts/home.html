@@ -1,0 +1,28 @@
+{{ define "main" }}
+<section class="intro">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</section>
+
+{{- with site.GetPage "/projects" }}
+<section class="block">
+  <h2>{{ T "projects" }}</h2>
+  <div class="cards">
+    {{- range .Pages.ByWeight }}{{ partial "project-card.html" . }}{{ end }}
+  </div>
+</section>
+{{- end }}
+
+{{- with site.GetPage "/blog" }}
+<section class="block">
+  <h2>{{ T "latestPosts" }}</h2>
+  {{- $posts := .Pages.ByDate.Reverse | first 5 }}
+  {{- if $posts }}
+  {{ partial "post-list.html" $posts }}
+  <p><a href="{{ .RelPermalink }}">{{ T "allPosts" }}</a></p>
+  {{- else }}
+  <p class="muted">{{ T "noPosts" }}</p>
+  {{- end }}
+</section>
+{{- end }}
+{{ end }}

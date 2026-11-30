@@ -1,0 +1,16 @@
+{{- /* Link to this page's translation; if there is none, to the same section (or home) in the other language. */ -}}
+{{- $page := . }}
+{{- $target := "" }}
+{{- range .Translations }}{{ $target = . }}{{ end }}
+{{- if not $target }}
+  {{- range hugo.Sites }}
+    {{- if ne .Language.Lang site.Language.Lang }}
+      {{- $other := . }}
+      {{- with $page.Section }}{{ with $other.GetPage (printf "/%s" .) }}{{ $target = . }}{{ end }}{{ end }}
+      {{- if not $target }}{{ $target = $other.Home }}{{ end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- with $target }}
+<a class="lang" href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}" title="{{ T "switchLanguageLabel" }}">{{ T "switchLanguageShort" }}</a>
+{{- end }}

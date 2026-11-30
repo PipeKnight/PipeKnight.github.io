@@ -1,0 +1,5 @@
+<aside class="placeholder" role="note">
+  <p class="placeholder-label">{{ T "placeholder" }}</p>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  <p class="placeholder-note">{{ T "placeholderNote" }}</p>
+</aside>

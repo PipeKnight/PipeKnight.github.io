@@ -1,0 +1,6 @@
+<article class="card">
+  <h3 class="card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  {{ with .Params.tagline }}<p class="tagline">{{ . }}</p>{{ end }}
+  {{ with .Params.tech }}<p class="meta">{{ delimit . " · " }}</p>{{ end }}
+  {{ partial "project-links.html" . }}
+</article>

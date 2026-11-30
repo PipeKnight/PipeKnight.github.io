@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="prose">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.tagline }}<p class="lead">{{ . }}</p>{{ end }}
+    {{- if eq .Section "blog" }}
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+    {{- if not .IsTranslated }}<p class="meta">{{ T "notTranslated" }}</p>{{ end }}
+    {{- end }}
+    {{- if eq .Section "projects" }}{{ partial "project-links.html" . }}{{ end }}
+  </header>
+  {{ .Content }}
+</article>
+{{ end }}
