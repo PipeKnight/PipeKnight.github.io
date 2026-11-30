@@ -8,9 +8,11 @@ enableRobotsTXT = true
 [params]
   githubProfile = "https://github.com/PipeKnight"
   # Project sites listed here are linked; any other project `site` URL
-  # is shown as "coming soon". Add the DRIG page once it is published:
-  # liveProjectSites = ["https://pipeknight.github.io/drig-race-driver/"]
-  liveProjectSites = []
+  # is shown as "coming soon".
+  liveProjectSites = [
+    "https://pipeknight.github.io/drig-race-driver/",
+    "https://pipeknight.github.io/drig-race-driver/ru/",
+  ]
 
 [languages]
   [languages.en]

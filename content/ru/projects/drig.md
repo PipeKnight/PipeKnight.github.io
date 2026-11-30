@@ -6,7 +6,7 @@ tagline: "DRIG: открытая реимплементация Race Driver: GRI
 description: "DRIG — открытая реимплементация Race Driver: GRID (2008) на Rust и движке Bevy."
 tech: ["Rust", "Bevy", "GPL-3.0-or-later"]
 repo: "https://github.com/PipeKnight/drig-race-driver"
-site: "https://pipeknight.github.io/drig-race-driver/"
+site: "https://pipeknight.github.io/drig-race-driver/ru/"
 ---
 
 {{< figure src="https://github.com/user-attachments/assets/f46aebc0-85d4-422a-9b75-f2b3b9c99744" alt="Гонка в DRIG" caption="Скриншот DRIG. На нём контент из Race Driver: GRID (2008), который принадлежит правообладателям и не подпадает под лицензию этого сайта." loading="lazy" >}}
