@@ -1,0 +1,12 @@
+{{- $messages := dict "email" (T "contactShowEmail") "telegram" (T "contactShowTelegram") -}}
+<ul class="contact-details" id="contact-methods" hidden>
+  {{- range slice "email" "telegram" }}
+  <li>
+    <button class="contact-reveal" type="button" data-contact="{{ . }}" data-hide-label="{{ T (cond (eq . "email") "contactHideEmail" "contactHideTelegram") }}" aria-expanded="false" aria-controls="contact-{{ . }}" hidden>{{ index $messages . }}</button>
+    <span id="contact-{{ . }}" hidden></span>
+  </li>
+  {{- end }}
+</ul>
+<noscript><p class="muted">{{ T "contactNoScript" }}</p></noscript>
+{{- $contacts := resources.Get "js/contact-details.js" | minify | fingerprint }}
+<script src="{{ $contacts.RelPermalink }}" integrity="{{ $contacts.Data.Integrity }}" defer></script>

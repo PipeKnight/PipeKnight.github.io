@@ -22,3 +22,18 @@ footerLicense = "Материалы: {{ .content }} · код: {{ .code }}"
 ccURL = "https://creativecommons.org/licenses/by/4.0/deed.ru"
 footerNoTracking = "Без аналитики, cookie и трекеров."
 publishedOn = "Опубликовано"
+
+[contactShowEmail]
+other = "Показать почту"
+
+[contactHideEmail]
+other = "Скрыть почту"
+
+[contactShowTelegram]
+other = "Показать ссылку на Telegram"
+
+[contactHideTelegram]
+other = "Скрыть ссылку на Telegram"
+
+[contactNoScript]
+other = "Включите JavaScript, чтобы увидеть почту и ссылку на Telegram, или напишите мне в LinkedIn."

@@ -16,6 +16,10 @@ The site has no analytics, no cookies, no trackers and no web fonts. The only st
 chosen light or dark theme, kept in the browser's `localStorage` after the visitor presses the
 theme button.
 
+Email and Telegram links are assembled locally after a visitor clicks a reveal button.
+This deters simple address harvesters, not bots that execute or inspect JavaScript.
+Visitors who disable JavaScript can still use LinkedIn.
+
 ## Layout
 
 | Path | Contents |

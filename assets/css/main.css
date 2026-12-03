@@ -199,3 +199,16 @@ th { font-weight: 600; }
   .facts { grid-template-columns: 1fr; gap: 0.1rem; }
   .facts dd { margin-bottom: 0.6rem; }
 }
+
+/* Contacts */
+.contact-details { list-style: none; padding: 0; }
+.contact-details li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.75rem; }
+.contact-details li > span { min-width: 0; overflow-wrap: anywhere; }
+.contact-reveal {
+  min-height: 2.75rem; padding: 0.25rem 0.7rem;
+  font: inherit; color: var(--accent);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 6px; cursor: pointer;
+}
+.contact-reveal:hover { color: var(--accent-hover); border-color: var(--muted); }
+.contact-reveal:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }

@@ -22,3 +22,18 @@ footerLicense = "Content: {{ .content }} · code: {{ .code }}"
 ccURL = "https://creativecommons.org/licenses/by/4.0/"
 footerNoTracking = "No analytics, no cookies, no trackers."
 publishedOn = "Published"
+
+[contactShowEmail]
+other = "Show email"
+
+[contactHideEmail]
+other = "Hide email"
+
+[contactShowTelegram]
+other = "Show Telegram link"
+
+[contactHideTelegram]
+other = "Hide Telegram link"
+
+[contactNoScript]
+other = "Enable JavaScript to reveal my email and Telegram link, or reach me on LinkedIn."
