@@ -3,6 +3,4 @@ title: "About"
 translationKey: "about"
 ---
 
-{{< placeholder >}}
-A few paragraphs about me: who I am, what I work on and what interests me.
-{{< /placeholder >}}
+Hi, I’m Evgeniy. I’m a software developer, and I like figuring out how old games work. These days I’m working on DRIG and a photo editor called Rehancer, and piecing together my family history.

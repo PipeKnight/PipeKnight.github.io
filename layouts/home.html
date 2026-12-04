@@ -1,6 +1,7 @@
 {{ define "main" }}
 <section class="intro">
   <h1>{{ .Title }}</h1>
+  {{ with site.GetPage "/about" }}{{ .Content }}{{ end }}
   {{ .Content }}
 </section>
 

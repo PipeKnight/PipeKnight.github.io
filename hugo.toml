@@ -12,6 +12,7 @@ enableRobotsTXT = true
   liveProjectSites = [
     "https://pipeknight.github.io/drig-race-driver/",
     "https://pipeknight.github.io/drig-race-driver/ru/",
+    "https://pipeknight.github.io/family-tree/",
   ]
 
 [languages]

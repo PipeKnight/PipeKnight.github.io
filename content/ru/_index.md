@@ -4,8 +4,4 @@ description: "Личный сайт PipeKnight: проекты, блог и ко
 translationKey: "home"
 ---
 
-{{< placeholder >}}
-Здесь будет короткое вступление.
-{{< /placeholder >}}
-
 Мой код на [GitHub](https://github.com/PipeKnight).
